@@ -37,8 +37,8 @@ background-attachment: fixed;
 }
 
 @keyframes letter {
-  from {-webkit-text-stroke: 1px violet;}
-  to {-webkit-text-stroke: 1px lime;}
+  from {-webkit-text-stroke: 1px lightgreen;}
+  to {-webkit-text-stroke: 1px blueviolet;}
 }
 
 a {
@@ -130,3 +130,4 @@ top: 10px;
 background-color: silver;
 color: #4dba32;
 }
+
