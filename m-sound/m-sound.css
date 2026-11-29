@@ -37,8 +37,8 @@ background-attachment: fixed;
 }
 
 @keyframes letter {
-  from {text-shadow: 1px 1px 25px blue;}
-  to {text-shadow: 1px 1px 25px fuchsia;}
+  from {-webkit-text-stroke: 1px violet;}
+  to {-webkit-text-stroke: 1px lime;}
 }
 
 a {
@@ -114,7 +114,10 @@ filter: brightness(30%);
 
 
 #heel {
-
+animation-name: letter;
+animation-duration: 4s;
+animation-iteration-count: infinite;
+animation-direction: alternate;
 
 
 }
