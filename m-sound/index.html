@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+<link href = 'm-sound.css' rel = 'stylesheet'>
+  </head>
+
+  <body>
+
+<div id = "player">
+    <div id="app" style="position: relative;">
+      <!-- Webamp will render as a child of this div -->
+    </div>
+</div>
+
+
+
+<div id = "text">
+<img src = "../mamasima_logo_yellow.png" id = "logo">
+<br>
+<span style = "font-size: 26px;">M-sound</span> is the sonic outlet of Mamasima Studio.
+<br>
+<span id = "shadow">M-sound is the sonic outlet of Mamasima Studio.</span>
+<br><br>
+It combines sounds created or recorded in Lagos, Nigeria (using inherited equipment and video games) with poetic text.
+<br>
+<span id = "shadow">It combines sounds created or recorded in Lagos, Nigeria (using inherited equipment and video games) with poetic text.</span>
+<br><br>
+View our catalogue in the table below or hover to play the tracks.
+
+
+<a href = "../index.html">go home</a>
+</div>
+
+<table>
+<th>Release</th>
+<th>Duration</th>
+<th>Description</th>
+<th>Click to download</th>
+
+<tr>
+<td>Room one</td>
+<td>~1.5 minutes</td>
+<td>Bedroom portal</td>
+<td><a href = "./room-one.zip" download>song + collage</a></td>
+</tr>
+
+<tr>
+<td>Room two</td>
+<td>~1.5 minutes</td>
+<td>By the window</td>
+<td><a href = "./room-two.zip" download>song + poem</a></td>
+</tr>
+
+<tr>
+<td>Room three</td>
+<td>~1.5 minutes</td>
+<td>A long tunnel</td>
+<td><a href = "./room-three.zip" download>song + collage</a></td>
+</tr>
+
+</table>
+
+
+
+<div style = "font-weight: bold; color: black; font-family: snell roundhand; -webkit-text-stroke: 1px lime; font-size: 111px; letter-spacing: 5px; text-align: center; text-shadow: 1px 1px 10px blue;" id = "heel">video game music</div>
+<br><br><br><br>
+
+
+<a href = "../index.html" id = "back">&emsp;back&emsp;</a>
+
+
+
+    <script type="module">
+      import Webamp from "https://unpkg.com/webamp@^2";
+      const webamp = new Webamp({
+        /**
+         * Here we list three tracks. Note that the `metaData` fields and
+         * duration are required to populate the playlist.  If any of those
+         * fields are omitted, Webamp will download at least part of each file
+         * on initial page load in order to determine the missing information.
+         */
+	
+        initialSkin: {
+          url: "./minimal-2.wsz",
+        },
+
+        initialTracks: [
+          {
+            metaData: {
+              title: "m-sound",
+              artist: "Room One",
+            },
+            // NOTE: Your audio file must be served from the same domain as your HTML
+            // file, or served with permissive CORS HTTP headers:
+            // https://docs.webamp.org/docs/guides/cors
+            url: "./m-tracks/room-one.mp3",
+            duration: 88.888888,
+          },
+          {
+            metaData: {
+              title: "m-sound",
+              artist: "Room Two",
+            },
+            // NOTE: Your audio file must be served from the same domain as your HTML
+            // file, or served with permissive CORS HTTP headers:
+            // https://docs.webamp.org/docs/guides/cors
+            url: "./m-tracks/room-two.mp3",
+            duration: 86.888888,
+          },
+          {
+            metaData: {
+              title: "m-sound",
+              artist: "Room Three",
+            },
+            // NOTE: Your audio file must be served from the same domain as your HTML
+            // file, or served with permissive CORS HTTP headers:
+            // https://docs.webamp.org/docs/guides/cors
+            url: "./m-tracks/room-three.mp3",
+            duration: 83.888888,
+          },
+        ],
+      });
+
+      // Returns a promise indicating when it's done loading.
+      webamp.renderInto(document.getElementById("app"));
+    </script>
+  </body>
+</html>

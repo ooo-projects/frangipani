@@ -1,0 +1,129 @@
+/*
+
+
+mamasima beige: #d3b998;
+mamasima brown: #913200;
+mamasima mahogany: #5b1500;
+mamasima light brown: #774317;
+*/
+
+* {
+  -webkit-box-sizing: border-box;
+     -moz-box-sizing: border-box;
+          box-sizing: border-box;
+
+  cursor: url('https://cdn.cursors-4u.net/previews/blue-arrow-30f502cc-64.webp') 18 18, auto !important;
+
+}
+
+body {
+padding-left: 3px;
+margin: 0 0;
+color: seagreen;
+-webkit-text-stroke: 1px firebrick;
+background-color: blue;
+font-size: 22px;
+font-family: arial narrow, sans-serif;
+font-weight: normal;
+letter-spacing: 3px;
+overflow-y: scroll;
+overflow-x: hidden;
+background-size: contain;
+height: 100vh;
+width: 100vw;
+background-image: url('../extraextra-white.png');
+border-top: 26px solid transparent;
+background-attachment: fixed;
+}
+
+@keyframes letter {
+  from {text-shadow: 1px 1px 25px blue;}
+  to {text-shadow: 1px 1px 25px fuchsia;}
+}
+
+a {
+color: forestgreen;
+text-decoration-color: green;
+font-size: 20px;
+}
+
+table {
+
+width: 90%;
+margin: 77px auto;
+background-color: rgba(240, 248, 255, 0.4);
+backdrop-filter: blur(90px);
+color: seagreen;
+z-index: 5;
+border: 1px solid dimgray;
+border-collapse: collapse;
+box-shadow: 2px 2px 5px #4c4c4c;
+-webkit-text-stroke: 1px firebrick;
+}
+
+
+td {
+border: 1px solid dimgray;
+border-collapse: collapse;
+padding: 11px;
+font-size: 17px;
+}
+
+
+#text {
+
+
+transform: rotate(4deg);
+margin: auto;
+background-color: rgba(240, 248, 255, 0.4);
+backdrop-filter: blur(90px);
+width: 606px;
+height: 404px;
+padding: 2%;
+box-shadow: 2px 2px 5px gray;
+border: 0.5px solid black;
+
+
+}
+
+#shadow {
+color: dimgray;
+-webkit-text-stroke: 0px transparent;
+}
+
+#app {
+
+cursor: default;
+margin-top: 222px;
+background-color: transparent;
+-webkit-text-stroke: 0px transparent;
+}
+
+#app:hover {
+
+z-index: 3;
+
+}
+
+#logo {
+
+width: 25px;
+filter: brightness(30%);
+
+}
+
+
+#heel {
+
+
+
+}
+
+
+#back {
+position: absolute;
+left: 10px;
+top: 10px;
+background-color: silver;
+color: #4dba32;
+}
